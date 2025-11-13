@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesquisar - Swap Tech</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #0a0a0a;
+      color: white;
+    }
+    .form-control {
+      background-color: #1a1a1a;
+      color: white;
+      border: 1px solid #00ff00;
+    }
+    .card {
+      background-color: #111;
+      color: white;
+      border: 1px solid #333;
+    }
+    .card:hover {
+      border-color: #00ff00;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container py-5">
+    <h1 class="text-success mb-4">🔍 Pesquisar</h1>
+
+    <form class="mb-4">
+      <input type="text" class="form-control" placeholder="Digite um termo para buscar...">
+    </form>
+
+    <h5 class="mb-3">Resultados encontrados:</h5>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card p-3">
+          <h5>Curso de Python</h5>
+          <p>Aprenda programação com Python do básico ao avançado.</p>
+          <a href="#" class="btn btn-success">Acessar</a>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-3">
+          <h5>Inteligência Artificial</h5>
+          <p>Conheça os conceitos e aplicações da IA na tecnologia moderna.</p>
+          <a href="#" class="btn btn-success">Acessar</a>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-3">
+          <h5>Curso de HTML e CSS</h5>
+          <p>Domine a base do desenvolvimento web com HTML e CSS.</p>
+          <a href="#" class="btn btn-success">Acessar</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

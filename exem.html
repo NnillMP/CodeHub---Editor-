@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeHub - Editor Online</title>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+      <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#" onclick="switchTab('editor')">
+        <img src="logoA.png" alt="Logo" style="height: 40px; margin-right: 2px;">
+        <b>CodeHub</b></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <ul class="navbar-nav ms-auto">
+    <li class="nav-item">
+      <a class="nav-link" href="./sutech/home.html" target="_blank" onclick="switchTab('sutech')">Sutech</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#" onclick="switchTab('editor')">Editor</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#" onclick="switchTab('apostila')">Apostila</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link " href="#" onclick="logout()">Deslogar</a>
+    </li>
+</ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+    <div class="container">
+       
+
+        <!-- Navegação de Abas -->
+        <div class="tabs">
+            <button class="tab-button active" onclick="switchTab('editor')">Editor</button>
+            <button class="tab-button" onclick="switchTab('apostila')">Apostila HTML</button>
+        </div>
+
+        <!-- Conteúdo da Aba Editor -->
+        <div id="editor" class="tab-content active">
+            <div class="buttons-container">
+                <button onclick="insertExample('<h1>Meu Título</h1>')">Título</button>
+                <button onclick="insertExample('<p>Meu parágrafo</p>')">Parágrafo</button>
+                <button onclick="insertExample('<img src=https://i.pinimg.com/236x/93/07/a3/9307a329057a60e7b6743f3b784250ef.jpg>')">Imagem</button>
+                <button class="btn-download" onclick="exportHTML()">Baixar HTML</button>
+            </div>
+
+            <div class="editor-section">
+                <div class="code-editor">
+                    <div class="editor-header">Código HTML</div>
+                    <textarea id="htmlCode" oninput="updatePreview()"><!DOCTYPE html>
+<html>
+<head>
+    <title>Meu Site</title>
+</head>
+<body>
+    <h1>Olá Mundo!</h1>
+    <p>Edite este código para ver as mudanças.</p>
+</body>
+</html></textarea>
+                </div>
+
+                <div class="preview">
+                    <div class="preview-header">Visualização</div>
+                    <div class="preview-content">
+                        <iframe id="previewFrame" title="Visualização HTML" sandbox="allow-same-origin"></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <div class="instructions">
+                <h2>Como Usar o Editor</h2>
+                <ul>
+                    <li>Escreva código HTML na área da esquerda</li>
+                    <li>Veja o resultado em tempo real na direita</li>
+                    <li>Utiliza a apostila se precisar</li>
+                    <li>Clique em "Baixar HTML" para salvar seu arquivo</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Conteúdo da Aba Apostila -->
+        <div id="apostila" class="tab-content">
+            <div class="apostila">
+                <h2>Apostila: Principais Tags do HTML</h2>
+                <p>Bem-vindo à apostila básica de HTML! Aqui você aprenderá as principais tags usadas para criar páginas web. HTML é a linguagem de marcação que estrutura o conteúdo. Cada tag tem uma função específica e deve ser usada corretamente.</p>
+
+                <h3>1. Estrutura Básica do HTML</h3>
+                <p>Toda página HTML começa com uma estrutura padrão. O documento é dividido em &lt;head&gt; (cabeçalho, invisível) e &lt;body&gt; (corpo, visível).</p>
+                <div class="tag-example">
+                    <div class="tag-code">&lt;!DOCTYPE html&gt;<br>
+                    &lt;html&gt;<br>
+                    &nbsp;&nbsp;&lt;head&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&lt;title&gt;Título da Página&lt;/title&gt;<br>
+                    &nbsp;&nbsp;&lt;/head&gt;<br>
+                    &nbsp;&nbsp;&lt;body&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;Conteúdo aqui<br>
+                    &nbsp;&nbsp;&lt;/body&gt;<br>
+                    &lt;/html&gt;</div>
+                    <div class="tag-description">Esta é a estrutura mínima. O &lt;title&gt; aparece na aba do navegador.</div>
+                </div>
+
+                <h3>2. Títulos (&lt;h1&gt; a &lt;h6&gt;)</h3>
+                <p>Usados para criar cabeçalhos. &lt;h1&gt; é o mais importante (título principal), &lt;h6&gt; é o menor.</p>
+                <div class="tag-example">
+                    <div class="tag-code">&lt;h1&gt;Título Principal&lt;/h1&gt;<br>
+                    &lt;h2&gt;Subtítulo&lt;/h2&gt;<br>
+                    &lt;h3&gt;Seção&lt;/h3&gt;</div>
+                    <div class="tag-description">Os títulos ajudam na hierarquia e SEO (otimização para motores de busca).</div>
+                </div>
+
+                <h3>3. Parágrafos (&lt;p&gt;)</h3>
+                <p>Para texto corrido. Cada &lt;p&gt; cria um novo parágrafo com espaçamento automático.</p>
+                <div class="tag-example">
+                    <div class="tag-code">&lt;p&gt;Este é um parágrafo de texto. Pode conter qualquer conteúdo textual.&lt;/p&gt;</div>
+                    <div class="tag-description">Use para organizar o texto em blocos legíveis.</div>
+                </div>
+
+                <h3>4. Imagens (&lt;img&gt;)</h3>
+                <p>Insere imagens. Não tem tag de fechamento (é auto-fechante). Use atributos como src (fonte) e alt (texto alternativo).</p>
+                <div class="tag-example">
+                    <div class="tag-code">&lt;img src="https://exemplo.com/imagem.jpg" alt="Descrição da imagem" width="300" height="200"&gt;</div>
+                    <div class="tag-description">O alt é importante para acessibilidade e quando a imagem não carrega.</div>
+                </div>
+
+                <h3>5. Links (&lt;a&gt;)</h3>
+                <p>Cria hyperlinks. O atributo href define o destino (URL).</p>
+                <div class="tag-example">
+                    <div class="tag-code">&lt;a href="https://www.google.com"&gt;Clique aqui para ir ao Google&lt;/a&gt;</div>
+                    <div class="tag-description">Pode linkar para sites externos, páginas internas ou arquivos.</div>
+                </div>
+
+                <h3>6. Listas (&lt;ul&gt;, &lt;ol&gt;, &lt;li&gt;)</h3>
+                <p>&lt;ul&gt; para listas não ordenadas (bullets), &lt;ol&gt; para ordenadas (números), &lt;li&gt; para itens.</p>
+                <div class="tag-example">
+                    <div class="tag-code">&lt;ul&gt;<br>
+                    &nbsp;&nbsp;&lt;li&gt;Item 1&lt;/li&gt;<br>
+                    &nbsp;&nbsp;&lt;li&gt;Item 2&lt;/li&gt;<br>
+                    &lt;/ul&gt;</div>
+                    <div class="tag-description">Útil para menus, listas de tarefas ou conteúdos enumerados.</div>
+                </div>
+
+                <h3>7. Divisões (&lt;div&gt;)</h3>
+                <p>Container genérico para agrupar elementos. Não tem significado semântico, mas é essencial para layout com CSS.</p>
+                <div class="tag-example">
+                    <div class="tag-code">&lt;div&gt;<br>
+                    &nbsp;&nbsp;&lt;p&gt;Conteúdo dentro da div&lt;/p&gt;<br>
+                    &lt;/div&gt;</div>
+                    <div class="tag-description">Use para seções de página que serão estilizadas.</div>
+                </div>
+
+                <h3>8. Dicas Finais</h3>
+                <p>- Sempre feche as tags corretamente (ex: &lt;p&gt;...&lt;/p&gt;).<br>
+                - Use atributos como id e class para estilização com CSS.<br>
+                - HTML5 introduziu tags semânticas como &lt;header&gt;, &lt;footer&gt;, &lt;section&gt; para melhor estrutura.<br>
+                - Teste seu código no editor acima para ver os resultados!</p>
+
+                <p><strong>Próximos passos:</strong> Aprenda CSS para estilizar e JavaScript para interatividade.</p>
+            </div>
+        </div>
+    </div>
+    <footer class="rodape">
+  <p class="mb-0">© 2025 CodeHub. Todos os direitos reservados.</p>
+</footer>
+
+    <script src="javas.js"></script>
+</body>
+</html>

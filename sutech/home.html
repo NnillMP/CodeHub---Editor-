@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Swap Tech</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"/>
+  <style>
+    body {
+      margin: 0;
+      background-color: #000;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    .main-content {
+      display: flex;
+      min-height: 100vh;
+    }
+
+    .sidebar {
+      width: 200px;
+      background-color: #111;
+      padding: 20px;
+      height: 100vh;
+      position: fixed;
+      top: 0;
+      left: 0;
+    }
+
+    .sidebar h2 {
+      color: white;
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .sidebar ul li {
+      padding: 10px 0;
+      cursor: pointer;
+      color: #ccc;
+    }
+
+    .sidebar ul li:hover {
+      color: white;
+    }
+
+    .content {
+      margin-left: 220px;
+      padding: 40px 20px;
+    }
+
+    .card {
+      background-color: #1f1f1f;
+      border: none;
+      color: white;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.05);
+    }
+
+    .card-title {
+      font-size: 1.2rem;
+      font-weight: bold;
+    }
+
+    .card-text {
+      color: #ccc;
+    }
+
+    footer {
+      background-color: #1c1c1c;
+      color: #ccc;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+
+    a.text-decoration-none {
+      text-decoration: none !important;
+    }
+  </style>
+</head>
+<body>
+  <div class="main-content">
+    <div class="sidebar">
+      <h2>Sutech</h2>
+      <ul>
+        <li onclick="window.location.href='pesquisar.html'">🔍 Pesquisar</li>
+        <li onclick="window.location.href='notificacoes.html'">🔔 Notificações</li>
+        <li onclick="window.location.href='reproducao.html'">🎥 Reprodução</li>
+        <li onclick="window.location.href='privacidade.html'">🔒 Privacidade</li>
+        <li onclick="window.location.href='perfil.html'">👤 Perfil</li>
+        <li onclick="window.location.href='exem.html'">📝 Editor (CodeHub)</li> <!-- NOVA OPÇÃO -->
+      </ul>
+    </div>
+
+    <div class="content">
+      <h2 class="mb-4">Categorias de Conhecimento</h2>
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+      
+
+        <!-- Matemática - CLICÁVEL -->
+        <div class="col">
+          <a href="matematica.html" class="text-decoration-none text-white">
+            <div class="card h-100">
+              <div class="card-body">
+                <h5 class="card-title">🔢 Matemática</h5>
+                <img src="https://s2-oglobo.glbimg.com/1EFyFzOl9StSTTqCxiWMDgGxwZc=/0x0:1721x1102/888x0/smart/filters:strip_icc()/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2024/R/K/F82810SEuNLHIubt3CxQ/matematica.jpg" class="card-img-top" width="300" height="200" alt="Tecnologia da Informação">
+                <p class="card-text">Lógica, números, fórmulas e resoluções que desenvolvem o raciocínio lógico.</p>
+              </div>
+            </div>
+          </a>
+        </div>
+
+
+        <!-- TI - CLICÁVEL -->
+        <div class="col">
+          <a href="ti.html" class="text-decoration-none text-white">
+            <div class="card h-100">
+              <div class="card-body">
+                <h5 class="card-title">💻 Tecnologia da Informação</h5>
+                <img src="https://www.findup.com.br/wp-content/uploads/2021/01/iStock-1282168959-scaled.jpg" class="card-img-top"  width="300" height="200" alt="Tecnologia da Informação">
+                <p class="card-text">Explore redes, sistemas, programação, segurança e tendências do mundo digital.</p>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <div class="col">
+          <a href="htmlpag.html" class="text-decoration-none text-white">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">👨‍💻 HTML Iniciante</h5>
+              <img src="https://blog.soaresdev.com/static/926ea487dfd0dc0bc35bef57c3e7b6a8/7422e/html5.png" class="card-img-top" width="300" height="200" alt="HTML">
+              <p class="card-text">Aprenda o básico da ferramenta.</p>
+            </div>
+          </div>
+          </a>
+        </div>
+
+         <div class="col">
+          <a  href="javaspag.html" class="text-decoration-none text-white">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">👨‍💻 JavaScript</h5>
+              <img src="https://files.ably.io/ghost/prod/2023/12/choosing-the-best-javascript-frameworks-for-your-next-project.png" class="card-img-top" width="300" height="200" alt="HTML">
+              <p class="card-text">Aprenda a deixar sua página interativa.</p>
+            </div>
+          </div>
+        </a>
+        </div>
+
+        <div class="col">
+          <a href="csspag.html" class="text-decoration-none text-white">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">✨ CSS</h5>
+              <img src="https://arquivo.devmedia.com.br/cursos/imagem/curso_1454.jpg" class="card-img-top" width="300" height="200" alt="HTML">
+              <p class="card-text">Aprenda como estilizar suas páginas web</p>
+            </div>
+          </div>
+        </div>
+        </a>
+      </div>
+
+      <!-- Últimas Notícias -->
+      <h2 class="mt-5 mb-4">📰 Últimas Notícias</h2>
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+        <div class="col">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">🚀 Nova atualização do Python</h5>
+              <p class="card-text">A versão mais recente do Python traz novos recursos de tipagem, melhorias de performance e correções de segurança.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">🤖 IA está revolucionando o mercado</h5>
+              <p class="card-text">Empresas de todos os setores estão investindo pesado em inteligência artificial para aumentar a produtividade e inovação.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card h-100">
+            <div class="card-body">
+              <h5 class="card-title">📱 Desenvolvimento Mobile em alta</h5>
+              <p class="card-text">Com a popularização dos smartphones, o mercado de apps continua crescendo com novas oportunidades para desenvolvedores.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div> <!-- fecha content -->
+  </div> <!-- fecha main-content -->
+
+  <footer>
+    <p>&copy; 2025 Swap Tech - Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>

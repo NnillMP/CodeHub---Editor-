@@ -1,0 +1,320 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        /*Estilização da Navbar*/
+        .navbar {
+    background-color: #1f1f1f !important;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    padding: 10px 20px;
+}
+
+.navbar-brand {
+    color: #60a5fa !important;
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+.navbar-toggler {
+    border-color: #444;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%28255,255,255,0.7%29' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.navbar-nav .nav-link {
+    color: #ccc !important;
+    font-weight: 500;
+    padding: 8px 15px;
+    transition: all 0.3s ease;
+    border-radius: 6px;
+}
+
+.navbar-nav .nav-link:hover {
+    background-color: #333;
+    color: #ffffff !important;
+}
+
+.navbar-nav .nav-link:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px #60a5fa;
+}
+
+/* Destaque específico para Editor, Apostila e Sutech */
+.navbar-nav .nav-link[href*="editor"],
+.navbar-nav .nav-link[href*="apostila"],
+.navbar-nav .nav-link[href*="sutech"] {
+    color: #60a5fa !important;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/*Final da Estilização*/
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding: 20px 0;
+        }
+
+        header h1 {
+            color: #60a5fa;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #cfcfcf;
+            font-size: 1.1rem;
+            font-weight: bold;
+
+        }
+
+        /* Estilos para as abas */
+        .tabs {
+            display: flex;
+            background: #1e1e1e;
+            border-radius: 8px 8px 0 0;
+            box-shadow: 0 2px 8px rgba(255,255,255,0.05);
+            margin-bottom: 0;
+        }
+
+        .tab-button {
+            flex: 1;
+            padding: 15px 20px;
+            border: none;
+            background: #2a2a2a;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            color: #aaa;
+            transition: all 0.3s ease;
+            border-bottom: 3px solid transparent;
+        }
+
+        .tab-button.active {
+            background: #1e1e1e;
+            color: #60a5fa;
+            border-bottom-color: #60a5fa;
+        }
+
+        .tab-button:hover {
+            background: #333;
+        }
+
+        .tab-content {
+            display: none;
+            background: #1e1e1e;
+            border-radius: 0 0 8px 8px;
+            box-shadow: 0 2px 8px rgba(255,255,255,0.05);
+            overflow: hidden;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        .buttons-container {
+            padding: 15px;
+            background: #2a2a2a;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: 1px solid #444;
+            background: #1e1e1e;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 14px;
+            color: #e0e0e0;
+            transition: all 0.3s ease;
+        }
+
+        button:hover {
+            background: #333;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(255,255,255,0.1);
+        }
+
+        .btn-download {
+            background: #60a5fa;
+            color: #fff;
+            border: none;
+            margin-left: auto;
+        }
+
+        .btn-download:hover {
+            background: #3b82f6;
+        }
+
+        .editor-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            padding: 20px;
+            margin-bottom: 0;
+        }
+
+        @media (max-width: 768px) {
+            .editor-section {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .code-editor, .preview {
+            background: #1e1e1e;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(255,255,255,0.05);
+            overflow: hidden;
+        }
+
+        .editor-header, .preview-header {
+            background: #2a2a2a;
+            padding: 15px;
+            border-bottom: 1px solid #444;
+            font-weight: 600;
+            color: #ccc;
+        }
+
+        textarea {
+            width: 100%;
+            height: 400px;
+            padding: 20px;
+            border: none;
+            resize: none;
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            line-height: 1.5;
+            background-color: #121212;
+            color: #e0e0e0;
+        }
+
+        textarea:focus {
+            outline: none;
+        }
+
+        .preview-content {
+            height: 400px;
+            padding: 0;
+            overflow: auto;
+        }
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* Estilos para a Apostila */
+        .apostila {
+            padding: 30px;
+            max-height: 600px;
+            overflow-y: auto;
+        }
+
+        .apostila h2 {
+            color: #60a5fa;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+            border-bottom: 2px solid #333;
+            padding-bottom: 10px;
+        }
+
+        .apostila h3 {
+            color: #3b82f6;
+            margin: 25px 0 15px 0;
+            font-size: 1.4rem;
+        }
+
+        .apostila p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        .tag-example {
+            background: #2a2a2a;
+            border-left: 4px solid #60a5fa;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 0 6px 6px 0;
+        }
+
+        .tag-code {
+            font-family: 'Courier New', monospace;
+            background: #333;
+            padding: 10px;
+            border-radius: 4px;
+            margin: 10px 0;
+            overflow-x: auto;
+            color: #e0e0e0;
+        }
+
+        .tag-description {
+            font-style: italic;
+            color: #aaa;
+            margin-top: 5px;
+        }
+
+        .instructions {
+            background: #1e1e1e;
+            border-radius: 8px;
+            padding: 25px;
+            box-shadow: 0 2px 8px rgba(255,255,255,0.05);
+            margin-top: 20px;
+        }
+
+        .instructions h2 {
+            color: #60a5fa;
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        .instructions ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .instructions li {
+            padding: 8px 0;
+            border-bottom: 1px solid #333;
+        }
+
+        .instructions li:last-child {
+            border-bottom: none;
+        }
+
+        .instructions li::before {
+            content: "•";
+            color: #60a5fa;
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-right: 10px;
+        }
+
+        .rodape{
+            text-align: center;
+            padding: 20px 10px; /* aumenta o espaço vertical e horizontal */
+            background-color: #1e1e1e; /* opcional: cor de fundo escura para modo escuro */
+            color: #e0e0e0; /* opcional: cor do texto clara para contraste */
+        }
